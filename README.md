@@ -36,6 +36,17 @@ StudApp is a web-based **Student Task Management System** developed using PHP an
 
 ---
 
+### 🖥️ Application Screenshots
+
+#### Admin Dashboard
+![Admin Dashboard](studapp_admin.png)
+
+#### User Management
+![User Management](studapp_user.png)
+
+#### View Task Page
+![View Task Page](studapp_viewtask.png)
+
 ## 📂 Project Structure
 
 ```text
